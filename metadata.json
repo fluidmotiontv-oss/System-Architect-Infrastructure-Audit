@@ -1,0 +1,6 @@
+{
+  "name": "System Architect & Infrastructure Audit",
+  "description": "Technical audit, application consolidation roadmap, and local server ISP deployment blueprint suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
